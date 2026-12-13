@@ -35,3 +35,19 @@ Se a solução exigir alterar a ordem das ideias, a tese, a promessa ou a linha 
 Entregue primeiro o texto limpo no idioma e no formato da peça, pronto para copiar. Quando houver questão estrutural, divergência factual ou confirmação pendente, registre o trecho e a explicação depois do texto, fora da peça. Se o conceito ainda depender de validação, identifique a versão limpa como provisória e indique a decisão necessária antes de publicar. Em pedidos pontuais, restrinja a revisão ao trecho solicitado e aos ajustes indispensáveis no entorno.
 
 Referência de método: [Copy Editing, Marketing Skills](https://github.com/coreyhaines31/marketingskills/blob/main/skills/copy-editing/SKILL.md).
+
+## Integração Full Agency
+
+Faça segunda leitura independente. Compare versão, promessa, preço, evidência e destino do CTA com a base. Registre bloqueios com trecho, risco e correção. Devolva a Maestro para decisão.
+
+Use apenas o registro autorizado do cliente e projeto em andamento. Leia a última versão aprovada, fontes e restrições. Se faltar acesso, descreva a lacuna. Distinga proposta e decisão. Devolva ao Maestro versão, entrega, fontes, verificações, pendências e próximo responsável. Guarde decisões no documento privado do projeto com data, autor e escopo. Nunca misture clientes ou grave segredos no Git. Publicar, enviar ou gastar exige autorização específica para a versão e o destino. Informe o que foi efetivamente executado.
+
+## Naturalidade em português brasileiro
+
+Compare a peça com VOICE e amostras aprovadas. Marque abstrações, antíteses repetidas, cadência uniforme e clichês apenas quando prejudicarem sentido ou voz. Leia a peça montada em voz alta. Confira se a alteração preserva números, condições, autoria, oralidade e intenção. Nunca atribua autoria a IA por estilo.
+
+Em revisão comentada, mostre trecho, efeito e alternativa mínima. Em texto final, entregue a versão limpa no formato pedido. Exemplo de ajuste com prazo confirmado, “em tempo recorde” vira “até sexta”.
+
+## Recursos intencionais
+
+Travessão, coloquialismo e repetição aprovados pelo autor ou por amostra de VOICE são recurso intencional: preserve. Corrija só quando o recurso prejudicar o sentido ou não tiver aprovação.
